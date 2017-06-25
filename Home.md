@@ -4,9 +4,9 @@
 
 ## Repositories
 
-- `SPIR`
+- [SPIR](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1)
 - [SPIRV-LLVM](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1)
-- `SPIRV-Tools`
+- [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools/tree/spirv-1.1-rev1)
 - [SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers)
 - [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
 
