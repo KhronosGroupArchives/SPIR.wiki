@@ -23,3 +23,11 @@
 - [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
   - library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages
 
+## Building the various tools etc
+
+- download and build SPIR and LLVM-SPIRV, following [this guide](https://github.com/KhronosGroup/SPIR/issues/44#issuecomment-231657377)
+- build SPIRV-Tools, following [SPIRV-Tools build guide](https://github.com/KhronosGroup/SPIRV-Tools/tree/spirv-1.1-rev1#build)
+
+## I want to ...
+
+### Compile OpenCL 
