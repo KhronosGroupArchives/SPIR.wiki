@@ -42,3 +42,4 @@
 
 - you can use the [binary parser](https://github.com/KhronosGroup/SPIRV-Tools/blob/7b33485f6e57a3020e66b9aadacf784739c5fec4/include/spirv-tools/libspirv.h#L425-L430), from `SPIRV-Tools`
   - note that you probably need the opcode headers, from [SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers/blob/63e1062a194750b354d48be8c16750d7a4d0dc4e/include/spirv/1.0/spirv.h#L644)
+  - [very simple example](https://github.com/hughperkins/pub-prototyping/blob/46e93662e33eb12b207a829c2bcd1d26ca8d7f21/spirv/test_spir_cpp.cpp), to get you started
