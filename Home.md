@@ -30,4 +30,6 @@
 
 ## I want to ...
 
-### Compile OpenCL 
+### Compile OpenCL to SPIR-V
+
+- See [creating-spir-v-binaries](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1#step-6-creating-spir-v-binaries)
