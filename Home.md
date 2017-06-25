@@ -17,7 +17,9 @@
   - SPIR-V validator
   - binary parser, usable from C/C++ code, to read SPIR-V binary files
 - [SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers)
-  - 
+  - header files for various languages.
+  - JSON files describing the grammar for the SPIR-V core instruction set
+  - The XML registry file
 - [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
 
 
