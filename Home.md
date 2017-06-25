@@ -10,8 +10,14 @@
   - the branch for the latest vailable verison of SPIR-V is [spirv-1.1](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1)
 - [SPIRV-LLVM](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1):
   - fork of llvm
+  - contain LLVM <-> SPIR-V converter
+  - serves as a foundation for LLVM-based front-end compilers targeting SPIR-V
 - [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools/tree/spirv-1.1-rev1)
+  - contains assembler and disassembler, to convert between SPIR-V binary and textual form
+  - SPIR-V validator
+  - binary parser, usable from C/C++ code, to read SPIR-V binary files
 - [SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers)
+  - 
 - [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
 
 
