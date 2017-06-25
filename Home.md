@@ -33,3 +33,7 @@
 ### Compile OpenCL to SPIR-V
 
 - See [creating-spir-v-binaries](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1#step-6-creating-spir-v-binaries)
+
+### Convert SPIR-V to llvm bytecode
+
+- see [run instructions for llvm SPIR-V](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1#run-instructions-for-llvm-spirv)
