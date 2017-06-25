@@ -4,8 +4,12 @@
 
 ## Repositories
 
-- [SPIR](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1)
-- [SPIRV-LLVM](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1)
+- [SPIR](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1):
+  - contains the `clang` compiler, that can take eg OpenCL source-code, and output SPIR-V binary form
+  - be careful to choose teh appropriate branch: by default it chagnes to `spir_12`, which is not SPIR-V, and is pretty old
+  - the branch for the latest vailable verison of SPIR-V is [spirv-1.1](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1)
+- [SPIRV-LLVM](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1):
+  - fork of llvm
 - [SPIRV-Tools](https://github.com/KhronosGroup/SPIRV-Tools/tree/spirv-1.1-rev1)
 - [SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers)
 - [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
