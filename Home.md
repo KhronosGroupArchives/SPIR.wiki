@@ -21,5 +21,5 @@
   - JSON files describing the grammar for the SPIR-V core instruction set
   - The XML registry file
 - [SPIRV-Cross](https://github.com/KhronosGroup/SPIRV-Cross)
-
+  - library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages
 
