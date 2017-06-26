@@ -40,7 +40,7 @@
 
 ### Read SPIR-V from C++
 
-- you can use the `llvm::ReadSPIRV` function, in the [SPIRV-LLVM](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1) repo:
+- you can use the `llvm::ReadSPIRV` function, in the [SPIRV-LLVM](https://github.com/KhronosGroup/SPIRV-LLVM/tree/khronos/spirv-3.6.1) repo, in the [llvm/Support/SPIRV.h](https://github.com/KhronosGroup/SPIRV-LLVM/blob/abe0f14fd9767fb244b9a5f4f2428ebf23a9aabb/include/llvm/Support/SPIRV.h#L100) header:
 ```
 #include "llvm/Support/SPIRV.h"
 ...
