@@ -2,6 +2,15 @@
 
 'SPIR' is the original 'thing', that was based directly on LLVM bytecode. 'SPIR-V' is the later 'thing', that is orthogonal to llvm bytecode, but based loosely on llvm 3.2.
 
+## Version history:
+
+In order of earlier to later:
+
+- SPIR 1.2
+- SPIR 2.0
+- SPIRV 1.1
+- SPIRV 1.2
+
 ## Repositories
 
 - [SPIR](https://github.com/KhronosGroup/SPIR/tree/spirv-1.1):
