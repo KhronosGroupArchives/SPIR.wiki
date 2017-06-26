@@ -60,5 +60,5 @@
   - [better (c++) example](https://github.com/KhronosGroup/SPIR/issues/72#issuecomment-310914229)
 
 I'm not sure the difference between these, but I assume that:
-- the SPIRV-LLVM `ReadSPIRV` function allows one to bring the full `llvm` infrastructure to bear on parsing and walking the tree
+- the SPIRV-LLVM `ReadSPIRV` function allows one to bring the full power of `llvm` to bear on parsing and walking the tree
 - the `SPIRV-Tools` method possibly is lighter-weight, does not need one to link with llvm, at runtime?
